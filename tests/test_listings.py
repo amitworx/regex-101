@@ -27,3 +27,9 @@ SOLUTIONS = sorted((ROOT / "chapters").glob("*/solutions/*.py"))
 def test_exercise_solutions(path: Path) -> None:
     """Solution files check themselves with assert statements and print 'All checks passed.'"""
     assert run(path).endswith("All checks passed.\n")
+
+
+def test_listing_names_are_unique_per_folder() -> None:
+    """Two listings in one folder must not share a stem, or they would share a .out file."""
+    stems = [(p.parent, p.stem) for p in ALL]
+    assert len(stems) == len(set(stems))
