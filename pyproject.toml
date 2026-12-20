@@ -1,0 +1,15 @@
+[project]
+name = "regex-101"
+version = "1.0.0"
+description = "Runnable code examples for the book Regex 101"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "chapters"]
+python_files = ["test_*.py"]
