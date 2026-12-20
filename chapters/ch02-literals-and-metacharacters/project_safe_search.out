@@ -1,0 +1,4 @@
+   'c++' -> Prices: $9.99 for [[C++]] basics, $19.99 for [[c++]] templates. Q&A? Yes.
+ '$9.99' -> Prices: [[$9.99]] for C++ basics, $19.99 for c++ templates. Q&A? Yes.
+  'q&a?' -> Prices: $9.99 for C++ basics, $19.99 for c++ templates. [[Q&A?]] Yes.
+     '.' -> Prices: $9[[.]]99 for C++ basics, $19[[.]]99 for c++ templates[[.]] Q&A? Yes[[.]]

@@ -1,0 +1,5 @@
+'12345'      loose=True  anchored=True  strict=True
+'1234'       loose=False anchored=False strict=False
+'123456'     loose=True  anchored=False strict=False
+'abc12345'   loose=True  anchored=False strict=False
+'12345\n'    loose=True  anchored=True  strict=False

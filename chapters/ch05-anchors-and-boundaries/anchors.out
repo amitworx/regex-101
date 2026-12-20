@@ -1,0 +1,3 @@
+[ 'ERROR disk full', 'ERROR gave up' ]
+[ 'cat' ]
+[ 'caf', index: 0, input: 'café', groups: undefined ]

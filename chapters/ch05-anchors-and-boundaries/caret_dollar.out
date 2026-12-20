@@ -1,0 +1,3 @@
+'Hello world'  starts=True  ends=False whole=False
+'Say Hello'    starts=False ends=True  whole=False
+'Hello'        starts=True  ends=True  whole=True

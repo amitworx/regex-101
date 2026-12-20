@@ -1,0 +1,3 @@
+images:   ['holiday.JPG', 'scan.jpeg', 'logo.png', 'diagram.svg']
+archives: ['archive.tar.gz']
+other:    ['notes.txt', 'clip.png.exe', 'draft.pdf', 'photo.jpg.bak']

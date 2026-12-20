@@ -1,0 +1,3 @@
+ca*t   matches ['ct', 'cat', 'caat', 'caaat']
+ca+t   matches ['cat', 'caat', 'caaat']
+ca?t   matches ['ct', 'cat']
