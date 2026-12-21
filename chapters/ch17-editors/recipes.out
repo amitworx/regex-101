@@ -1,0 +1,52 @@
+# Trim trailing spaces
+total = 1   
+print(total)	
+  -->
+total = 1
+print(total)
+
+# Swap two arguments
+move(x, y); move(a, b)
+  -->
+move(y, x); move(b, a)
+
+# Quote a list of words
+red
+green
+blue
+  -->
+"red",
+"green",
+"blue",
+
+# var to const
+var total = 0;
+var  name= 'Ada';
+  -->
+const total = 0;
+const name = 'Ada';
+
+# Markdown links to HTML
+See [the docs](https://example.com).
+  -->
+See <a href="https://example.com">the docs</a>.
+
+# Delete empty lines
+a
+
+
+b
+   
+c
+  -->
+a
+b
+c
+
+# CSV row to a dict
+ada,36
+alan,41
+  -->
+{"name": "ada", "age": 36},
+{"name": "alan", "age": 41},
+

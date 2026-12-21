@@ -1,0 +1,8 @@
+2026-12-21 09:16:44 ERROR [pay] card declined order=1042 user=ada@example.com
+2026-12-21 09:18:30 ERROR [web] GET /admin 500 31ms
+---
+2400ms
+---
+INFO at 09h15
+WARN at 09h15
+ERROR at 09h16

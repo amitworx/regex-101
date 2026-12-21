@@ -1,0 +1,6 @@
+('Ada Lovelace', 'ada@example.com')
+('Alan Turing', 'alan.turing@example.org')
+('Linus T.', 'LINUS@EXAMPLE.COM')
+('Margaret Hamilton', 'margaret@example.com')
+---
+[('Grace Hopper',), ('Linus T.',)]

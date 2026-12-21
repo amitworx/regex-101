@@ -28,8 +28,12 @@ def listings() -> list[Path]:
 
 
 def available(path: Path) -> bool:
-    tool = NEEDS.get(path.suffix)
-    return tool is None or shutil.which(tool) is not None
+    """True if the interpreter, and any tool named in a '# requires: a b' first line, is installed."""
+    tools = [NEEDS[path.suffix]] if path.suffix in NEEDS else []
+    first = path.read_text(encoding="utf-8").splitlines()[:1]
+    if first and first[0].startswith("# requires:"):
+        tools += first[0].split(":", 1)[1].split()
+    return all(shutil.which(t) is not None for t in tools)
 
 
 def run(path: Path) -> str:

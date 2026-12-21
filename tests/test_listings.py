@@ -20,7 +20,7 @@ def test_listing_output(path: Path) -> None:
     assert run(path) == expected.read_text(encoding="utf-8")
 
 
-SOLUTIONS = sorted(p for p in (ROOT / "chapters").glob("*/solutions/*") if p.suffix in {".py", ".mjs"})
+SOLUTIONS = sorted(p for p in (ROOT / "chapters").glob("*/solutions/*") if p.suffix in {".py", ".mjs", ".sh"})
 
 
 @pytest.mark.parametrize("path", SOLUTIONS, ids=[f"{p.parent.parent.name}{p.suffix}" for p in SOLUTIONS])
