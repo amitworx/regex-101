@@ -1,0 +1,7 @@
+try 'aab'    at 0
+  try 'ab'     at 3
+  backtrack
+  try 'ab'     at 2
+  try 'b'      at 3
+  try '(end)'  at 4
+matched: aaab

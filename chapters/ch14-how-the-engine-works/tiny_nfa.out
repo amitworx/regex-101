@@ -1,0 +1,3 @@
+n=10  set-based steps=44   backtracking steps=1368
+n=20  set-based steps=84   backtracking steps=12653
+n=40  set-based steps=164  backtracking steps=148998

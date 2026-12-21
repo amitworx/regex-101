@@ -1,0 +1,3 @@
+no nesting  result=None  fast=True
+possessive  result=None  fast=True
+atomic      result=None  fast=True

@@ -1,0 +1,7 @@
+code points=1  utf-8 bytes= 1  A  [U+0041]
+code points=1  utf-8 bytes= 2  é  [U+00E9]
+code points=2  utf-8 bytes= 3  é  [U+0065 U+0301]
+code points=1  utf-8 bytes= 4  😀  [U+1F600]
+code points=2  utf-8 bytes= 8  👍🏽  [U+1F44D U+1F3FD]
+code points=5  utf-8 bytes=18  👨‍👩‍👧  [U+1F468 U+200D U+1F469 U+200D U+1F467]
+LATIN SMALL LETTER E WITH ACUTE | COMBINING ACUTE ACCENT

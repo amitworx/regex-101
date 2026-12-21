@@ -1,0 +1,4 @@
+(?<=USD|EUR)\d+      ok
+(?<=\$|USD )\d+      error: look-behind requires fixed-width pattern
+(?<=\w+ )\d+         error: look-behind requires fixed-width pattern
+['5', '7']

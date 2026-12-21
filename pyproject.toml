@@ -5,7 +5,9 @@ description = "Runnable code examples for the book Regex 101"
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
-dependencies = []
+dependencies = [
+    "regex>=2026.12.19",
+]
 
 [dependency-groups]
 dev = ["pytest>=8"]

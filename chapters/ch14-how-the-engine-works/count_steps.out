@@ -1,0 +1,3 @@
+".*"     -> '"hi" to "everyone"'       steps=28
+".*?"    -> '"hi"'                     steps=10
+"[^"]*"  -> '"hi"'                     steps=8

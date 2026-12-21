@@ -1,0 +1,3 @@
+a*ab       -> <re.Match object; span=(0, 4), match='aaab'>
+a*+ab      -> None
+(?>a*)ab   -> None

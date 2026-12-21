@@ -1,0 +1,5 @@
+^(a+)+$        -> ^a+$               same answers on samples: True
+^(a|a)*$       -> ^a*$               same answers on samples: True
+^(\w|\d)+$     -> ^\w+$              same answers on samples: True
+^\d+\d+x$      -> ^\d{2,}x$          same answers on samples: True
+^(.*,)*end$    -> ^(?:[^,]*,)*end$   same answers on samples: True

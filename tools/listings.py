@@ -17,7 +17,7 @@ CHAPTERS = ROOT / "chapters"
 RUNNERS = {
     ".py": lambda p: [sys.executable, p.name],
     ".mjs": lambda p: ["node", p.name],
-    ".sh": lambda p: ["bash", p.name],
+    ".sh": lambda p: [shutil.which("bash") or "bash", p.name],
     ".php": lambda p: ["php", p.name],
 }
 NEEDS = {".mjs": "node", ".sh": "bash", ".php": "php"}
