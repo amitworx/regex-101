@@ -20,12 +20,14 @@ def test_listing_output(path: Path) -> None:
     assert run(path) == expected.read_text(encoding="utf-8")
 
 
-SOLUTIONS = sorted((ROOT / "chapters").glob("*/solutions/*.py"))
+SOLUTIONS = sorted(p for p in (ROOT / "chapters").glob("*/solutions/*") if p.suffix in {".py", ".mjs"})
 
 
-@pytest.mark.parametrize("path", SOLUTIONS, ids=[p.parent.parent.name for p in SOLUTIONS])
+@pytest.mark.parametrize("path", SOLUTIONS, ids=[f"{p.parent.parent.name}{p.suffix}" for p in SOLUTIONS])
 def test_exercise_solutions(path: Path) -> None:
     """Solution files check themselves with assert statements and print 'All checks passed.'"""
+    if not available(path):
+        pytest.skip(f"tool for {path.suffix} not installed")
     assert run(path).endswith("All checks passed.\n")
 
 

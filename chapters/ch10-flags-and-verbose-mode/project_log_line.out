@@ -1,0 +1,3 @@
+09:15:02 INFO app.server | Listening on port 8080
+09:15:09 WARNING app.db | Slow query: 2.4s
+09:16:44 ERROR app.payments | Card declined for order 1042

@@ -1,0 +1,4 @@
+message: missing ), unterminated subpattern
+position: 0
+(\d+
+^

@@ -1,0 +1,4 @@
+['red', 'green', 'blue', 'yellow']
+['', 'leading', 'and', 'trailing', '']
+['a', 'b', 'c,d']
+['12', '+', '7', '*', '3', '-', '4']

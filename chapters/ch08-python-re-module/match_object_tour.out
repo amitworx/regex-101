@@ -1,0 +1,5 @@
+'  colour=blue  '
+(?P<key>\w+)=(?P<value>\w+)
+value
+blue is the colour
+9 13

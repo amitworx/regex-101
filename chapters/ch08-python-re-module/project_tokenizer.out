@@ -1,0 +1,2 @@
+[('NAME', 'total'), ('OP', '='), ('NAME', 'price'), ('OP', '*'), ('NUMBER', '1.2'), ('OP', '+'), ('OP', '('), ('NAME', 'tax'), ('OP', '-'), ('NUMBER', '3'), ('OP', ')')]
+SyntaxError: unexpected '$' at position 6
