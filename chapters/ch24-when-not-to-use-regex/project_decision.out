@@ -1,0 +1,5 @@
+does the line contain 'ERROR'?     -> use string methods: in, startswith, split, replace
+get all links from a web page      -> use a parser made for HTML
+find phone numbers in emails       -> use a regex
+check a birthday is a real date    -> use regex for the shape, then code or a library for the meaning
+evaluate (1 + (2 * 3))             -> use a real parser (or a small hand-written scanner)

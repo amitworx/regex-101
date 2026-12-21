@@ -1,0 +1,5 @@
+'Qty: 3 x Widget'      -> (3, 'Widget')
+'qty 10 x gadget  '    -> (10, 'Gadget')
+'2x Sprocket'          -> (2, 'Sprocket')
+'Qty:1 x Widget'       -> (1, 'Widget')
+'no quantity given'    -> None

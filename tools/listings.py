@@ -24,7 +24,8 @@ NEEDS = {".mjs": "node", ".sh": "bash", ".php": "php"}
 
 
 def listings() -> list[Path]:
-    return sorted(p for p in CHAPTERS.rglob("*") if p.suffix in RUNNERS and "solutions" not in p.parts)
+    return sorted(p for p in CHAPTERS.rglob("*") if p.suffix in RUNNERS and "solutions" not in p.parts
+                  and not p.name.startswith("test_"))
 
 
 def available(path: Path) -> bool:

@@ -1,0 +1,4 @@
+'  ada   LOVELACE '        -> 'ada LOVELACE'
+'margaret\t\thamilton'     -> 'margaret hamilton'
+'  45 '                    -> '45'
+'line one\r\nline two'     -> 'line one line two'

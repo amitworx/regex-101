@@ -1,0 +1,7 @@
+ada@example.com      pragmatic=True  html5=True
+a.b+tag@mail.co.uk   pragmatic=True  html5=True
+no-at-sign           pragmatic=False html5=False
+two@@signs.com       pragmatic=False html5=False
+spaces in@x.com      pragmatic=False html5=False
+user@localhost       pragmatic=False html5=True
+o'brien@example.ie   pragmatic=True  html5=True

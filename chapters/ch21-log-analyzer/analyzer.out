@@ -1,0 +1,6 @@
+Requests: 12  (unparsed lines: 1)
+By status: {'2xx': 5, '3xx': 2, '4xx': 3, '5xx': 2}
+Top paths: [('/index.html', 3), ('/api/orders', 3)]
+Server errors: 2 (17%)
+Slow (>=1s): [('/api/orders', 5.002), ('/api/orders', 2.4)]
+Suspicious IPs: {'192.0.2.77': 3}

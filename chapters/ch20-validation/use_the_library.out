@@ -1,0 +1,8 @@
+192.168.0.1   -> IPv4
+256.1.1.1     -> invalid
+::1           -> IPv6
+2001:db8::42  -> IPv6
+https://example.com/a?b=1  -> True
+ftp://files.example.org    -> False
+example.com                -> False
+https://                   -> False
