@@ -15,5 +15,10 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: "26"
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: "11.0.x"
+      - name: Start PostgreSQL and MySQL for Chapter 18
+        run: docker compose up -d --wait
       - run: uv sync
       - run: uv run pytest -q

@@ -33,5 +33,5 @@ def test_exercise_solutions(path: Path) -> None:
 
 def test_listing_names_are_unique_per_folder() -> None:
     """Two listings in one folder must not share a stem, or they would share a .out file."""
-    stems = [(p.parent, p.stem) for p in ALL]
+    stems = [(p.parent, p.stem.lower()) for p in ALL]  # lower(): Windows and macOS ignore case
     assert len(stems) == len(set(stems))

@@ -5,7 +5,11 @@ Runnable examples, mini projects and exercise solutions for the book
 
 ## Quick start
 
-You need Python 3.12+ and [uv](https://docs.astral.sh/uv/). Node.js 22+ is optional, for the JavaScript examples.
+You need Python 3.12+ and [uv](https://docs.astral.sh/uv/). Optional: Node.js 24+ for the JavaScript examples, PHP 8+, .NET 10+ and Rust for Chapter 19, and Docker for the PostgreSQL and MySQL examples in Chapter 18:
+
+```
+docker compose up -d --wait
+```
 
 ```
 git clone https://github.com/amitworx/regex-101
@@ -26,7 +30,7 @@ uv run python chapters/ch01-first-match/first_search.py
 uv run pytest
 ```
 
-Listings that need a tool you don't have (Node, Bash, PHP) are skipped.
+Listings that need a tool you don't have (Node, Bash, PHP, .NET, Rust, or the Docker databases) are skipped.
 
 ## License
 

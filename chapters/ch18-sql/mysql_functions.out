@@ -1,0 +1,23 @@
++-------------------+
+| name              |
++-------------------+
+| Ada Lovelace      |
+| Alan Turing       |
+| Linus T.          |
+| Margaret Hamilton |
++-------------------+
++-------------------+
+| name              |
++-------------------+
+| Ada Lovelace      |
+| Margaret Hamilton |
++-------------------+
++-------------------+--------------+-------------+-------------------+
+| name              | digits       | domain      | first_4_digits_at |
++-------------------+--------------+-------------+-------------------+
+| Ada Lovelace      | 442079460958 | example.com |                 8 |
+| Alan Turing       | 02079460018  | example.org |                 5 |
+| Grace Hopper      | 5558675309   | navy        |                11 |
+| Linus T.          | 5550199      | EXAMPLE.COM |                 5 |
+| Margaret Hamilton |              | example.com |                 0 |
++-------------------+--------------+-------------+-------------------+

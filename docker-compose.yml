@@ -1,0 +1,27 @@
+# Databases for the Chapter 18 SQL listings. Start them with:  docker compose up -d --wait
+services:
+  postgres:
+    image: postgres:17
+    container_name: regex101-postgres
+    environment:
+      POSTGRES_PASSWORD: regex101
+      POSTGRES_DB: regex101
+    volumes:
+      - ./docker/customers.sql:/docker-entrypoint-initdb.d/customers.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "regex101"]
+      interval: 2s
+      retries: 30
+
+  mysql:
+    image: mysql:8.4
+    container_name: regex101-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: regex101
+      MYSQL_DATABASE: regex101
+    volumes:
+      - ./docker/customers.sql:/docker-entrypoint-initdb.d/customers.sql:ro
+    healthcheck:
+      test: ["CMD", "mysql", "-uroot", "-pregex101", "-e", "SELECT COUNT(*) FROM regex101.customers"]
+      interval: 3s
+      retries: 40

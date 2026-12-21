@@ -1,0 +1,21 @@
+       name        |    digits    |   domain    | vowels 
+-------------------+--------------+-------------+--------
+ Ada Lovelace      | 442079460958 | example.com |      6
+ Alan Turing       | 02079460018  | example.org |      4
+ Grace Hopper      | 5558675309   | navy        |      4
+ Linus T.          | 5550199      | EXAMPLE.COM |      2
+ Margaret Hamilton |              | example.com |      6
+(5 rows)
+
+ first_only | every 
+------------+-------
+ a+b-c      | a+b+c
+(1 row)
+
+ colour 
+--------
+ red
+ green
+ blue
+(3 rows)
+
